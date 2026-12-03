@@ -1,0 +1,4 @@
+"use client";
+
+import ResourceManager from '@/components/admin/ResourceManager';
+export default function BrandsPage(){return <ResourceManager title="Thương hiệu" description="Quản lý thương hiệu nhạc cụ đang kinh doanh." resource="thuong_hieu" defaults={{ten:'',thu_tu_hien_thi:1,mo_ta:'',logo_url:'',trang_thai:1}} searchKeys={['ten','mo_ta']} fields={[{key:'ten',label:'Tên thương hiệu',required:true},{key:'thu_tu_hien_thi',label:'Thứ tự hiển thị',type:'number',min:0},{key:'logo_url',label:'Đường dẫn logo',full:true},{key:'mo_ta',label:'Mô tả',type:'textarea',full:true},{key:'trang_thai',label:'Trạng thái',type:'select',options:[{value:1,label:'Đang hoạt động'},{value:0,label:'Đang ẩn'}]}]} columns={[{key:'ten',label:'Thương hiệu'},{key:'mo_ta',label:'Mô tả'},{key:'thu_tu_hien_thi',label:'Thứ tự'},{key:'trang_thai',label:'Trạng thái',render:v=>Number(v)?'Đang hoạt động':'Đang ẩn'}]}/>}

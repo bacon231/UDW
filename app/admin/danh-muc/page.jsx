@@ -1,0 +1,4 @@
+"use client";
+
+import ResourceManager from '@/components/admin/ResourceManager';
+export default function CategoriesPage(){return <ResourceManager title="Danh mục sản phẩm" description="Quản lý nhóm nhạc cụ và danh mục hiển thị trên cửa hàng." resource="danh_muc_san_pham" defaults={{ten:'',slug:'',trang_thai:1,thu_tu_hien_thi:1,image_url:''}} searchKeys={['ten','slug']} fields={[{key:'ten',label:'Tên danh mục',required:true},{key:'slug',label:'Đường dẫn (slug)',required:true},{key:'thu_tu_hien_thi',label:'Thứ tự hiển thị',type:'number',min:0},{key:'image_url',label:'Đường dẫn hình ảnh',full:true},{key:'trang_thai',label:'Trạng thái',type:'select',options:[{value:1,label:'Đang hoạt động'},{value:0,label:'Đang ẩn'}]}]} columns={[{key:'ten',label:'Tên danh mục'},{key:'slug',label:'Slug'},{key:'thu_tu_hien_thi',label:'Thứ tự'},{key:'trang_thai',label:'Trạng thái',render:v=>Number(v)?'Đang hoạt động':'Đang ẩn'}]}/>}

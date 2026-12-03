@@ -1,0 +1,24 @@
+MUSICSTORE - TRANG CHỦ MỚI
+
+Cách dùng:
+1. Giải nén vào một thư mục mới.
+2. Mở thư mục chứa package.json bằng VS Code.
+3. Chạy npm install (chỉ lần đầu).
+4. Chạy npm run dev:all.
+5. Mở http://localhost:3000. Dừng bằng Ctrl+C.
+
+Nếu muốn giữ dữ liệu và thư viện hiện có, sao lưu dự án rồi chỉ chép các tệp sau từ bản mới vào đúng vị trí:
+- app/(user)/page.jsx
+- app/(user)/home.css
+- app/(user)/layout.jsx
+- components/user/Header.jsx
+- components/user/Footer.jsx
+- public/instrument-placeholder.svg
+Không ghi đè db.json nếu bạn đã thay đổi dữ liệu trên máy.
+
+Bố cục mới: banner lớn + hai ô phụ, sáu danh mục, tab sản phẩm nổi bật, khối tư vấn nền tối, khu vực ưu đãi, thương hiệu, bài viết, dịch vụ, header và footer đồng bộ.
+Ảnh lấy từ dữ liệu sản phẩm; khi không tải được sẽ hiện ảnh dự phòng. Một số ảnh ngoài phụ thuộc kết nối mạng.
+Nút giỏ ở thẻ sản phẩm mở trang chi tiết để chọn mua. Mã ưu đãi lấy từ db.json và có thể sao chép; bản này không bổ sung quy trình áp mã vào thanh toán.
+Không thay đổi dữ liệu, chức năng quản trị hay các thư viện.
+
+Kiểm tra: JSX các tệp thay đổi hợp lệ; npm run build thành công. Chưa xác minh trực quan bằng trình duyệt trong môi trường thực hiện.
